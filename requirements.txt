@@ -1,0 +1,12 @@
+Flask==3.0.2
+Flask-SQLAlchemy==3.1.1
+SQLAlchemy==2.0.36
+
+# CockroachDB dialect for SQLAlchemy
+sqlalchemy-cockroachdb==2.0.2
+
+# psycopg3 driver (required for CockroachDB)
+psycopg[binary]==3.2.3
+
+# Production web server
+gunicorn==21.2.0
